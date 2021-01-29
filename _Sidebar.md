@@ -1,8 +1,8 @@
-> Add links here to pages to provide organization or hierarchy.
+> Add links to pages ([syntax](https://docs.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-links)) to provide organization or hierarchy.
 
-- [Wiki Home](TACC/Frontera-Portal/wiki/)
+- [[Home]]
 - Processes
     - [add a page]
 - Proposals
-    - [Share Components Across CMS & Portal](/TACC/Frontera-Portal/wiki/Ideas-to-Share-Components-Across-CMS-&-Portal)
+    - [[Ideas to Share Components Across CMS And Portal]]
  
