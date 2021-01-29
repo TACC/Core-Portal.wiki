@@ -1,0 +1,1 @@
+A space for thoughts and discussion on architecture or coding best practices to follow, big and small. (Organization can be refined as we populate this section.)
