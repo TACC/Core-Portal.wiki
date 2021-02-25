@@ -14,7 +14,7 @@ Some tasks require a developer to delete their user.
 
 2. Enter python shell:
     ```
-    root@container:/srv/www/portal/server# python manage.py shell
+    python manage.py shell
     ```
 
 3. Find & Delete your user:
