@@ -30,6 +30,10 @@ Some tasks require a developer to delete their user.
     my_user.delete()
     ```
 
+### Notes
+
+> If you are superuser, you can delete it from the web interface. However, to become superuser you had to get into the shell anyway and set your `is_staff` flag.
+
 ### Reference
 
 - Source: [Confluence "Testing task/FP-702"](https://confluence.tacc.utexas.edu/x/FgDHCw) (and [a Slack reference](https://tacc-team.slack.com/archives/GQW4Q8HLG/p1604502630178600?thread_ts=1604501191.176800&cid=GQW4Q8HLG))
