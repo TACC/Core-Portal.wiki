@@ -6,6 +6,8 @@ Some tasks require a developer to delete their user.
 
 ### Steps
 
+0. Completely shut down all of your containers and restart them.
+
 1. Login to docker shell:
 
     ```
