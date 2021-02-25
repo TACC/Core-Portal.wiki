@@ -9,7 +9,7 @@ Some tasks require a developer to delete their user.
 1. Login to docker shell:
 
     ```
-    docker exec -it core_portal_cms /bin/bash
+    docker exec -it core_portal_django /bin/bash
     ```
 
 2. Enter python shell:
