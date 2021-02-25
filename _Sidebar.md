@@ -2,7 +2,7 @@
 
 - [[Home]]
 - Processes
-    - [add a page]
+    - [[How to Delete Your User (Abridged)]]
 - Proposals
     - [[Ideas to Share Components Across CMS And Portal]]
  
