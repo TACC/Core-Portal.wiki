@@ -23,7 +23,7 @@ Some tasks require a developer to delete their user.
     ```
     from django.contrib.auth import get_user_model
     from portal.apps.onboarding.models import SetupEvent
-    # Get your user model
+    # Get your user model (change "my_username" to your username)
     my_user = get_user_model().objects.get(username="my_username")
     # Inspect your user setup events, if things go wrong and we need additional debugging data
     events = SetupEvent.objects.all().filter(user=my_user)
