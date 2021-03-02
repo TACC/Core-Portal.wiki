@@ -1,0 +1,35 @@
+Some tasks require a developer to have a user with staff-level permissions.
+
+### Use Cases
+
+- Test Onboarding as an admin.
+
+### Steps
+
+0. Completely shut down all of your containers and restart them.
+
+1. Login to docker shell:
+
+    ```
+    docker exec -it core_portal_django /bin/bash
+    ```
+
+2. Enter python shell:
+    ```
+    python manage.py shell
+    ```
+
+3. Find & Update your user:
+    ```
+    from django.contrib.auth import get_user_model
+    from portal.apps.onboarding.models import SetupEvent
+    # Get your user model (change "my_username" to your username)
+    from django.contrib.auth import get_user_model
+    my_user = get_user_model().objects.get(username="my_username")
+    # Inspect your user setup events, if things go wrong and we need additional debugging data
+    events = SetupEvent.objects.all().filter(user=my_user)
+    print(events)
+    # Set your local user to be "staff"
+    my_user.is_staff = True
+    my_user.save()
+    ```
