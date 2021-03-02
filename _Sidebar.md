@@ -2,7 +2,7 @@
 
 - [[Home]]
 - Processes
-    - [[How to Delete Your User (Abridged)]]
+    - [[How to Delete Your User]]
     - [[How to Set Your User to Staff]]
 - Proposals
     - [[Ideas to Share Components Across CMS And Portal]]
