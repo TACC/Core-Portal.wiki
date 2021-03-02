@@ -2,7 +2,7 @@ Some tasks require a developer to have a user with staff-level permissions.
 
 ### Use Cases
 
-- Test Onboarding as an admin.
+- Test Onboarding as an admin (at URL `/workbench/onboarding/admin`).
 
 ### Steps
 
