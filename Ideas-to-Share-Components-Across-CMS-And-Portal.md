@@ -1,3 +1,5 @@
+### Goal
+
 How can we consistently share a component on a Portal and a CMS?
 
 ### Needs
@@ -9,7 +11,7 @@ Use Cases:
 - [Visqueue](https://visqueue.tacc.utexas.edu/) (to be used on new Frontera website)
 - (once we solve it, use cases can grow)
 
-Rules:
+Guidelines:
 - Do not duplicate code (how header shared content during 2020).
 - Do not load from CMS after page load via AJAX (how header shares "components" since early 2021).
 - Do not maintain the same component with two technologies (unless there's a DRY way to do this).
