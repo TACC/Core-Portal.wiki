@@ -8,6 +8,7 @@
 - Instructions
     - [[How to Delete Your User]]
     - [[How to Set Your User to Staff]]
+ - Troubleshooting
+    - [[Websocket Handshake 302 Failure]]
 - Proposals
     - [[Ideas to Share Components Across CMS And Portal]]
- 
