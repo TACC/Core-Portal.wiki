@@ -1,6 +1,14 @@
 ## Features & Enhancements
 > Proposed in 2021-02. Expounded upon on 2021-03-04.
 
+> <details><summary>Dev BA & UI BA</summary>
+> 
+> The BA (Business Analyst) role is split between two roles:
+> - __Dev BA__ (Development Business Analyst): served by the Development Manager and the Project Manager
+> - __UI BA__ (UI & UX Business Analyst): served by a UI Developer
+> 
+> </details>
+
 New features, or enhancements, should be planned _at least_ one sprint in advance of the sprint on which they are worked.
 
 0. Receive stakeholder wants. Sources:
