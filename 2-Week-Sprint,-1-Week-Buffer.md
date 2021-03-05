@@ -12,4 +12,4 @@ Work on tasks that can be completed in two weeks.
 Do **not** introduce new code (unless for resolving comment on past sprint's PR).
 
 1. Review PR's for past sprint's work.
-2. Plan for next sprint.
+2. [[Plan for next sprint|Sprint Planning]].
