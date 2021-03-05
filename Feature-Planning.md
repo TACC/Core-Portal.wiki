@@ -1,5 +1,5 @@
 ## Features & Enhancements
-> Proposed in 2021-02. Documented on 2021-03-04.
+> Proposed in 2021-02. Expounded upon on 2021-03-04.
 
 New features, or enhancements, should be planned _at least_ one sprint in advance of the sprint on which they are worked.
 
