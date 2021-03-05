@@ -13,7 +13,7 @@ New features, or enhancements, should be planned _at least_ one sprint in advanc
 0. Receive stakeholder wants. Sources:
     - Dev BA
     - Design
-    - Developers
+    - Developers⁰
 1. Understand stakeholder wants. Participants:
     - Dev BA
     - (for interfaces) Design
@@ -27,6 +27,7 @@ New features, or enhancements, should be planned _at least_ one sprint in advanc
     - Dev BA (or Developers)
     - (for interfaces) UI BA (or Designers)
 
+> ⁰ Developers become technical users, so they can notice room for improvement and explain it clearly.
 > ¹ These participants can be optional if feature is:
 > 1. simple enough,
 > 2. documented well enough, or
