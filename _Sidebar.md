@@ -3,7 +3,8 @@
 - [[Home]]
 - Processes
     - [[2 Week Sprint, 1 Week Buffer]]
-    - [[Planning Features and Sprints]]
+    - [[Feature Planning]]
+    - [[Sprint Planning]]
 - Instructions
     - [[How to Delete Your User]]
     - [[How to Set Your User to Staff]]
