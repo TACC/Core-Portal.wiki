@@ -8,7 +8,7 @@
 > 
 > </details>
 
-New features, or enhancements, should be planned _at least_ one sprint in advance of the sprint on which they are worked.
+New features, or enhancements, should be planned _at least_ one [[sprint|2 Week Sprint, 1 Week Buffer]] in advance of the sprint on which they are worked.
 
 0. Receive stakeholder wants. Sources:
     - Dev BA
