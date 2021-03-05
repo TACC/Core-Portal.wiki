@@ -1,4 +1,3 @@
-## Features & Enhancements
 > Proposed in 2021-02. Expounded upon on 2021-03-04.
 
 > <details><summary>Dev BA & UI BA</summary>
