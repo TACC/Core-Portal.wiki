@@ -28,6 +28,7 @@ New features, or enhancements, should be planned _at least_ one sprint in advanc
     - (for interfaces) UI BA (or Designers)
 
 > ⁰ Developers become technical users, so they can notice room for improvement and explain it clearly.
+>
 > ¹ These participants can be optional if feature is:
 > 1. simple enough,
 > 2. documented well enough, or
