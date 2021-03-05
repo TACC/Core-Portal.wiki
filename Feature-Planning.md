@@ -27,6 +27,8 @@ New features, or enhancements, should be planned _at least_ one sprint in advanc
     - Dev BA (or Developers)
     - (for interfaces) UI BA (or Designers)
 
+> <details><summary>Footnotes</summary>
+> 
 > ⁰ Developers become technical users, so they can notice room for improvement and explain it clearly.
 >
 > ¹ These participants can be optional if feature is:
@@ -35,3 +37,5 @@ New features, or enhancements, should be planned _at least_ one sprint in advanc
 > 3. already familiar to other participant(s).
 >
 > ² Depending on availability and familiarity, others may finalize requirements on behalf of the relevant BA.
+>
+> </details>
