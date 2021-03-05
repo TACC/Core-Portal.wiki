@@ -1,7 +1,7 @@
 ## Sprints
 > Proposed in 2021-02. Expounded upon on 2021-03-04.
 
-A sprint should be planned in the "Buffer Week" before it.
+A sprint should be planned in the [[Buffer Week| 2 Week Sprint, 1 Week Buffer]] before it.
 
 1. Receive expected tasks from Dev BA.
 2. Receive technical debt from developers.
