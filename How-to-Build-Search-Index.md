@@ -14,7 +14,7 @@ Site search requires an index of content available to search.
 
 3. Index all searchable content:
     ```
-    manage.py rebuild_index
+    python manage.py rebuild_index
     ```
 
 #### Portal
