@@ -38,11 +38,9 @@ Site search requires an index of content available to search.
     setup_allocations_index()
     ```
 
-4. Create a project(?):
-    ```
-    from portal.apps.projects.models.base import ProjectId
-    ProjectId.objects.create(value=1).save()
-    ```
+### Notes
+
+- Larger picture, related to Projects a.k.a. Shared Workspaces, "step 3 should ideally be done before any projects are created."
 
 ### Reference
 
