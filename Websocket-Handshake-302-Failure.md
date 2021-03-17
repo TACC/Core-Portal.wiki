@@ -4,7 +4,7 @@ An error like `WebSocket connection to 'wss://cep.dev/ws/notifications/' failed:
 
 ## Solutions
 
-### Review Browser Security
+### A. Review Browser Security
 
 Your browser's security settings may be the culprit.
 
