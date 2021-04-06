@@ -8,6 +8,7 @@
 - Instructions
     - [[How to Delete Your User]]
     - [[How to Set Your User to Staff]]
+    - [[How to Build Search Index]]
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
 - Proposals
