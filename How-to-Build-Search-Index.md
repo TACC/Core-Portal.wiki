@@ -31,7 +31,7 @@ Site search requires an index of content available to search.
 
 #### CMS
 
-See [Core-CMS/wiki: How to Build Search Index](https://github.com/TACC/Core-CMS/wiki/How-to-Build-Search-Index).
+See [Core-CMS/wiki: How to Build Search Index](https://github.com/TACC/Core-CMS/wiki/How-to-Build-Search-Index), but use `core_portal_cms` for the docker service name.
 
 ### Reference
 
