@@ -2,22 +2,9 @@ Site search requires an index of content available to search.
 
 ### Steps
 
-0. Completely shut down all of your containers and restart them.
-
-#### CMS
-
-1. Login to docker shell:
-
-    ```
-    docker exec -it core_portal_cms /bin/bash
-    ```
-
-3. Index all searchable content:
-    ```
-    python manage.py rebuild_index
-    ```
-
 #### Portal
+
+0. Completely shut down all of your containers and restart them.
 
 1. Login to docker shell:
 
@@ -38,9 +25,13 @@ Site search requires an index of content available to search.
     setup_allocations_index()
     ```
 
-### Notes
+##### Notes
 
 - Larger picture, related to Projects a.k.a. Shared Workspaces, "step 3 should ideally be done before any projects are created."
+
+#### CMS
+
+See [Core-CMS/wiki: How to Build Search Index](https://github.com/TACC/Core-CMS/wiki/How-to-Build-Search-Index).
 
 ### Reference
 
