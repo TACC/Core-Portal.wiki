@@ -25,6 +25,7 @@ Ways to Package:
 - [React Components](https://reactjs.org/docs/components-and-props.html)
 
 Ways to Share:
+- To share markup with server-side template logic (Portal Navigation), share templates and data server-side.
 - To share React Components to CMS, wrap React Component in a Custom Element.\*
 - To share Custom Elements to Portal, wrap Custom Element in React Component.
 - To share (any) component to CMS, wrap each in a Django CMS plugin.
