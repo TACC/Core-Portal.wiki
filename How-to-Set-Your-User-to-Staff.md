@@ -21,7 +21,6 @@ Some tasks require a developer to have a user with staff-level permissions.
 
 3. Find & Update your user:
     ```
-    from django.contrib.auth import get_user_model
     from portal.apps.onboarding.models import SetupEvent
     # Get your user model (change "my_username" to your username)
     from django.contrib.auth import get_user_model
