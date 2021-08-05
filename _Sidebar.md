@@ -8,7 +8,7 @@
     - [[PR Submission Guidelines]]
 - Instructions
     - [[How to Delete Your User]]
-    - [[How to Set Your User to Staff]]
+    - [[How to Set Your User as Staff or Superuser]]
     - [[How to Build Search Index]]
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
