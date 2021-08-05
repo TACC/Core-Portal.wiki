@@ -28,7 +28,8 @@ Some tasks require a developer to have a user with staff-level permissions.
     # Inspect your user setup events, if things go wrong and we need additional debugging data
     events = SetupEvent.objects.all().filter(user=my_user)
     print(events)
-    # Set your local user to be "staff"
+    # Set your local user to be "staff" or "superuser"
     my_user.is_staff = True
+    # my_user.is_superuser = True
     my_user.save()
     ```
