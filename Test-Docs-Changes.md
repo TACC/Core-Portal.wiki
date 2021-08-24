@@ -2,7 +2,7 @@
 
 1. Deploy branch on available development server for the relevant project.
 
-# Via Remote CMS Docker Image on Local Portal
+# Via Remote Docs Docker Image on Local Portal
 
 > __Warning__: These steps have __not__ been thoroughly verified.
 
