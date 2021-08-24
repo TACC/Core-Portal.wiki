@@ -10,6 +10,7 @@
     - [[How to Delete Your User]]
     - [[How to Set Your User as Staff or Superuser]]
     - [[How to Build Search Index]]
+    - [[Test Docs Changes]]
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
 - Proposals
