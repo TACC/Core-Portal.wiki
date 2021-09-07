@@ -12,7 +12,7 @@
 
     <details><summary>Alternative</summary>
 
-    - To ensure you have the latest image, run: `docker-compose -f ./server/conf/docker/docker-compose-dev.all.debug.yml pull docs`
+    - To ensure you have the latest image, run: `docker-compose -f ./server/conf/docker/docker-compose-dev.all.debug.yml pull docs` ([source](https://tacc-team.slack.com/archives/GQW4Q8HLG/p1631031627060300?thread_ts=1631027501.056500&cid=GQW4Q8HLG))
 
     </details>
 
