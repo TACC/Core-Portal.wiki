@@ -34,7 +34,7 @@ Some tasks require a developer to delete their user.
 
 ### Notes
 
-> If you are superuser, you can delete a user from the web interface. However, to become superuser you had to get into the shell anyway to perform steps from [[How to Set Your User to Staff]].
+> If you are superuser, you can delete a user from the web interface. However, to become superuser you had to get into the shell anyway to perform steps from [[How to Set Your User as Staff or Superuser]].
 
 ### Reference
 
