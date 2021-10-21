@@ -17,3 +17,4 @@
     - [[Ideas to Share Components Across CMS And Portal]]
 - Management
     - [[Creating Local CA and signed cert]]
+    - [[Projects and Elastic Search]]
