@@ -1,8 +1,8 @@
-### Goal
+## Goal
 
 How can we consistently share a component on a Portal and a CMS?
 
-### Needs
+## Needs
 
 Use Cases:
 - System Monitor (on [Frontera Home page](https://frontera-portal.tacc.utexas.edu/))
@@ -16,7 +16,7 @@ Guidelines:
 - Do not load from CMS after page load via AJAX (how header shares "components" since early 2021).
 - Do not maintain the same component with two technologies (unless there's a DRY way to do this).
 
-### Ideas
+## Ideas
 
 Ways to Package:
 - [custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) (web standard)
@@ -31,4 +31,10 @@ Ways to Share:
 - To share (any) component to CMS, wrap each in a Django CMS plugin.
 - To share (any) component to (any) site, wrap each as a Python app.
 
-> \* The Custom Element must use React if it exists, or otherwise load it. That process itself could be encapsulated in a Custom Element.
+---
+
+<details><summary>Footnotes</summary>
+
+\* The Custom Element must use React if it exists, or otherwise load it. That process itself could be encapsulated in a Custom Element.
+
+</details>
