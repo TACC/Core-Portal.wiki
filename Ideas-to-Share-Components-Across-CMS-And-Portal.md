@@ -23,6 +23,7 @@ Ways to Package:
 - [Django CMS plugins](http://docs.django-cms.org/en/latest/how_to/custom_plugins.html)
 - Python apps ([PIP](https://pypi.org/), [Poetry](https://python-poetry.org/))
 - [React Components](https://reactjs.org/docs/components-and-props.html)
+- 🆕 N/A: Build independently with shared resources
 
 Ways to Share:
 - To share markup with server-side template logic (Portal Navigation), share templates and data server-side.
@@ -30,6 +31,7 @@ Ways to Share:
 - To share Custom Elements to Portal, wrap Custom Element in React Component.
 - To share (any) component to CMS, wrap each in a Django CMS plugin.
 - To share (any) component to (any) site, wrap each as a Python app.
+- 🆕 To share CSS & reference markup to any project, create a Node package (https://github.com/tacc-wbomar/Core-Styles).
 
 ---
 
