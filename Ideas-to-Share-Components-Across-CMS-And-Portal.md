@@ -1,6 +1,6 @@
 ## Goal
 
-How can we consistently share a component on a Portal and a CMS?
+How can we consistently share a component on a Portal and a CMS and any other web UI?
 
 ## Needs
 
@@ -15,6 +15,12 @@ Guidelines:
 - Do not duplicate code (how header shared content during 2020).
 - Do not load from CMS after page load via AJAX (how header shares "components" since early 2021).
 - Do not maintain the same component with two technologies (unless there's a DRY way to do this).
+
+Wishes:
+- Use [Typescript](https://www.typescriptlang.org/).
+- Don't be locked into a build process.
+
+<sub>⚠️ Wishes may conflict.</sub>
 
 ## Ideas
 
