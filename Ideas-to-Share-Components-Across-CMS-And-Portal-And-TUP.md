@@ -23,23 +23,23 @@ Wishes:
 ## Ideas
 
 Ways to Package:
-- [custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) (web standard)
-- [Django CMS plugins](http://docs.django-cms.org/en/latest/how_to/custom_plugins.html)
-- Python apps ([PIP](https://pypi.org/), [Poetry](https://python-poetry.org/))
-- [React Components](https://reactjs.org/docs/components-and-props.html)
+- **[React Components](https://reactjs.org/docs/components-and-props.html)**
     - [How to Use React with djangoCMS 3.5.2 and above?](https://vinitkumar.me/2018-05-24-React-With-Django-CMS/)
     - [Connecting React components with Django · Richie](https://richie.education/docs/django-react-interop)
     - [example usage](https://universitas.github.io/universitas.no/)
-- 🆕 : Build independently with shared resources
+- 🆕 : Build independently with shared styles
+- ~~[custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)~~ (web standard)
+- ~~[Django CMS plugins](http://docs.django-cms.org/en/latest/how_to/custom_plugins.html)~~
+- ~~Python apps ([PIP](https://pypi.org/), [Poetry](https://python-poetry.org/))~~
 
 Ways to Share:
-- 🆕 : **Use React Components for Portal and TUP via Node package. CMS can load minimal React as necessary to load.**
+- 🆕 : **Node package with React Components. CMS loads just enough React to load Component.**
 - 🆕 : To share CSS & reference markup to any project via [Node package](https://github.com/tacc-wbomar/Core-Styles).
-- _To share markup with server-side template logic (Portal Navigation), share templates and data server-side._
-- _To share React Components to CMS, wrap React Component in a Custom Element.\*_
-- _To share Custom Elements to Portal, wrap Custom Element in React Component._
-- _To share (any) component to CMS, wrap each in a Django CMS plugin._
-- _To share (any) component to (any) site, wrap each as a Python app._
+- ~~To share markup with server-side template logic (Portal Navigation), share templates and data server-side._
+- ~~To share React Components to CMS, wrap React Component in a Custom Element.\*~~
+- ~~To share Custom Elements to Portal, wrap Custom Element in React Component.~~
+- ~~To share (any) component to CMS, wrap each in a Django CMS plugin.~~
+- ~~To share (any) component to (any) site, wrap each as a Python app.~~
 
 ---
 
