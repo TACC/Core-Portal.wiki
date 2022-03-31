@@ -20,8 +20,6 @@ Wishes:
 - Use [Typescript](https://www.typescriptlang.org/).
 - Don't be locked into a build process.
 
-<sub>⚠️ Wishes may conflict.</sub>
-
 ## Ideas
 
 Ways to Package:
