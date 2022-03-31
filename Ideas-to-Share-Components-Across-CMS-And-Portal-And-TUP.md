@@ -34,7 +34,7 @@ Ways to Package:
 
 Ways to Share:
 - 🆕 : **Use React Components for Portal and TUP via Node package. CMS can load minimal React as necessary to load.**
-- 🆕 : To share CSS & reference markup to any project via Node package (https://github.com/tacc-wbomar/Core-Styles).
+- 🆕 : To share CSS & reference markup to any project via [Node package](https://github.com/tacc-wbomar/Core-Styles).
 - _To share markup with server-side template logic (Portal Navigation), share templates and data server-side._
 - _To share React Components to CMS, wrap React Component in a Custom Element.\*_
 - _To share Custom Elements to Portal, wrap Custom Element in React Component._
