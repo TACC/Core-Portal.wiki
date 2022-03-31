@@ -35,12 +35,13 @@ Ways to Package:
 - 🆕 : Build independently with shared resources
 
 Ways to Share:
-- To share markup with server-side template logic (Portal Navigation), share templates and data server-side.
-- To share React Components to CMS, wrap React Component in a Custom Element.\*
-- To share Custom Elements to Portal, wrap Custom Element in React Component.
-- To share (any) component to CMS, wrap each in a Django CMS plugin.
-- To share (any) component to (any) site, wrap each as a Python app.
-- 🆕 : To share CSS & reference markup to any project, create a Node package (https://github.com/tacc-wbomar/Core-Styles).
+- _To share markup with server-side template logic (Portal Navigation), share templates and data server-side._
+- _To share React Components to CMS, wrap React Component in a Custom Element.\*_
+- _To share Custom Elements to Portal, wrap Custom Element in React Component._
+- _To share (any) component to CMS, wrap each in a Django CMS plugin._
+- _To share (any) component to (any) site, wrap each as a Python app._
+- 🆕 : To share CSS & reference markup to any project via Node package (https://github.com/tacc-wbomar/Core-Styles).
+- 🆕 : **Use React Components for Portal and TUP via Node package. CMS can load minimal React as necessary to load.**
 
 ---
 
