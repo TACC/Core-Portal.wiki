@@ -2,6 +2,21 @@
 
 How can we consistently share a component on a Portal and a CMS and any other web UI?
 
+## Decision (as of 2022-03-31)
+
+Create a Node package with [React Components](https://reactjs.org/docs/components-and-props.html).
+- Core Portal uses them via its React framework.
+- TUP uses them via its React framework.
+- CMS could use them via some solution.\*
+
+<details><summary>* CMS Solutions</summary>
+
+- [How to Use React with djangoCMS 3.5.2 and above?](https://vinitkumar.me/2018-05-24-React-With-Django-CMS/)
+- [Connecting React components with Django](https://richie.education/docs/django-react-interop)
+- [example usage](https://universitas.github.io/universitas.no/)
+
+</details>
+
 ## Needs
 
 Use Cases:
@@ -25,7 +40,7 @@ Wishes:
 Ways to Package:
 - **[React Components](https://reactjs.org/docs/components-and-props.html)**
     - [How to Use React with djangoCMS 3.5.2 and above?](https://vinitkumar.me/2018-05-24-React-With-Django-CMS/)
-    - [Connecting React components with Django · Richie](https://richie.education/docs/django-react-interop)
+    - [Connecting React components with Django](https://richie.education/docs/django-react-interop)
     - [example usage](https://universitas.github.io/universitas.no/)
 - 🆕 : Build independently with shared styles
 - ~~[custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) (web standard)~~
