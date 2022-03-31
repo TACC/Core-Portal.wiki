@@ -35,7 +35,7 @@ Ways to Package:
 Ways to Share:
 - 🆕 : **Node package with React Components. CMS loads just enough React to load Component.**
 - 🆕 : To share CSS & reference markup to any project via [Node package](https://github.com/tacc-wbomar/Core-Styles).
-- ~~To share markup with server-side template logic (Portal Navigation), share templates and data server-side._
+- ~~To share markup with server-side template logic (Portal Navigation), share templates and data server-side.~~
 - ~~To share React Components to CMS, wrap React Component in a Custom Element.\*~~
 - ~~To share Custom Elements to Portal, wrap Custom Element in React Component.~~
 - ~~To share (any) component to CMS, wrap each in a Django CMS plugin.~~
