@@ -28,7 +28,7 @@ Ways to Package:
     - [Connecting React components with Django · Richie](https://richie.education/docs/django-react-interop)
     - [example usage](https://universitas.github.io/universitas.no/)
 - 🆕 : Build independently with shared styles
-- ~~[custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)~~ (web standard)
+- ~~[custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) (web standard)~~
 - ~~[Django CMS plugins](http://docs.django-cms.org/en/latest/how_to/custom_plugins.html)~~
 - ~~Python apps ([PIP](https://pypi.org/), [Poetry](https://python-poetry.org/))~~
 
