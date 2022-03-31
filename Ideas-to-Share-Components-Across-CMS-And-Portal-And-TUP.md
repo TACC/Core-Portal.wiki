@@ -9,7 +9,7 @@ Use Cases:
 - Ticket Listing
 - Header Search Bar, Portal Navigation, CMS Navigation, Logo, and "Branding"
 - [Visqueue](https://visqueue.tacc.utexas.edu/) (to be used on new Frontera website)
-- (once we solve it, use cases can grow)
+- Allocations
 
 Guidelines:
 - Do not duplicate code (how header shared content during 2020).
