@@ -14,7 +14,7 @@
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
 - Proposals
-    - [[Ideas to Share Components Across CMS And Portal]]
+    - [[Ideas to Share Components Across CMS And Portal And TUP]]
 - Management
     - [[Creating Local CA and signed cert]]
     - [[Projects and Elastic Search]]
