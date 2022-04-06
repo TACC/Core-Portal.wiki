@@ -13,6 +13,7 @@
     - [[Test Docs Changes]]
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
+    - [[Local Env Does Not Pass Allocations Onboarding]]
 - Proposals
     - [[Ideas to Share Components Across CMS And Portal And TUP]]
 - Management
