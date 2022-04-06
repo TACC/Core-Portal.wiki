@@ -11,7 +11,7 @@ Upon setting up a fresh dev environment, or maybe a new user in an existing envi
 
 ### B. Delete User
 
-1. Delete your user in the database (which forces onboarding to re-run).﹡
+1. Delete your user in the database (which forces onboarding to re-run).
 
 ## Related
 
