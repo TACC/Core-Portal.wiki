@@ -11,6 +11,7 @@
     - [[How to Set Your User as Staff or Superuser]]
     - [[How to Build Search Index]]
     - [[Test Docs Changes]]
+    - [[How to Stop Auto Login]]
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
     - [[Local Env Does Not Pass Allocations Onboarding]]
