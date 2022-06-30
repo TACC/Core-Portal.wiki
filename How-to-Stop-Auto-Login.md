@@ -6,6 +6,6 @@ Some testing require a developer to log out.
 
 ### Options
 
-**A.** Delete cookies from `portals-api.tacc.utexa.edu`.
+**A.** Delete cookies from `portals-api.tacc.utexas.edu`.
 
 **B.** Use an incognito/private window to be logged out.
