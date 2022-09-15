@@ -37,3 +37,7 @@ Some tasks require a developer to have a user with staff-level permissions.
     events = SetupEvent.objects.all().filter(user=my_user)
     print(events)
     ```
+
+### Related
+
+- [TACC/Core-CMS: How to Set Your User as Staff (or Superuser)](https://github.com/TACC/Core-CMS/wiki/How-to-Set-Your-User-as-Staff-(or-Superuser))
