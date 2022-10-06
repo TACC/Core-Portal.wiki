@@ -4,7 +4,7 @@ When creating a new PR, the PR template will include a few pre-populated fields.
 
 ### After submission
 
-When submitting a PR, make a post in the #frontera-portal-prgrmrs Slack channel to notify the team that the PR is up, and initiate a discussion thread on the post, tagging the reviewers on Slack.
+When submitting a PR, make a post in the #cepv2_dev Slack channel to notify the team that the PR is up, and initiate a discussion thread on the post, tagging the reviewers on Slack.
 
 e.g.
 > New PR: FP-1234 Backend Enhancements
