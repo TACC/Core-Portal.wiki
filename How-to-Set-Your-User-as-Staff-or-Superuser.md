@@ -1,5 +1,9 @@
 Some tasks require a developer to have a user with staff-level permissions.
 
+See [CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231).
+
+<details><summary>Archived</summary>
+
 ### Use Cases
 
 - Test Onboarding as an admin (at URL `/workbench/onboarding/admin`).
@@ -37,6 +41,8 @@ Some tasks require a developer to have a user with staff-level permissions.
     events = SetupEvent.objects.all().filter(user=my_user)
     print(events)
     ```
+
+</details>
 
 ### Related
 
