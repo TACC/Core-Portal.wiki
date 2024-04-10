@@ -1,0 +1,19 @@
+1. Connect to portal_django (core_portal_django, if you are on local dev) `docker exec -it portal_core /bin/bash`
+2. attach to shell 
+`
+python3 manage.py shell
+`
+3. run
+```
+from django.contrib.auth.models import User
+from django.core.exceptions import ObjectDoesNotExist
+
+users = User.objects.all()
+for u in users:
+    try:
+        u.profile.setup_complete = False
+        u.profile.save()
+    except ObjectDoesNotExist:
+        print(f"Profile not found for user: {u.username}")
+        continue
+```
