@@ -12,6 +12,7 @@
     - [[How to Build Search Index]]
     - [[Test Docs Changes]]
     - [[How to Stop Auto Login]]
+    - [How to Reset onboarding status of all users](https://github.com/TACC/Core-Portal/wiki/How-to-reset-onboarding-status-of-all-users)
  - Troubleshooting
     - [[Websocket Handshake 302 Failure]]
     - [[Local Env Does Not Pass Allocations Onboarding]]
