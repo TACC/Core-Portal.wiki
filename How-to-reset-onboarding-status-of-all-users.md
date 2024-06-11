@@ -1,4 +1,4 @@
-1. Connect to portal_django (core_portal_django, if you are on local dev) `docker exec -it portal_core /bin/bash`
+1. Connect to portal_django (core_portal_django, if you are on local dev) `docker exec -it portal_django /bin/bash`
 2. attach to shell 
 `
 python3 manage.py shell
