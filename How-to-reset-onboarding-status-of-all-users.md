@@ -15,10 +15,9 @@ for u in users:
         u.profile.setup_complete = False
         u.profile.save()
         setup_step = SystemAccessStepV3(u)
-        setup_step.log("portal.apps.onboarding.steps.system_access_v3.SystemAccessStepV3 reset from shell")
+        setup_step.prepare()
         setup_step.user.profile.setup_complete = False
         setup_step.user.profile.save()
-        setup_step.prepare()
     except ObjectDoesNotExist:
         print(f"Profile not found for user: {u.username}")
         continue
