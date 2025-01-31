@@ -6,13 +6,14 @@ Some tasks require a developer to have a user with staff-level permissions.
 
 ### Steps
 
-0. Completely shut down all of your containers and restart them.
+0. (Optional) Completely shut down all of your containers and restart them.
 
 1. Login to docker shell:
 
     ```
-    docker exec -it core_portal_django /bin/bash
+    docker exec -it portal_django /bin/bash
     ```
+    If you are on local, container name is core_portal_django.
 
 2. Enter python shell:
     ```
