@@ -11,9 +11,8 @@ Some tasks require a developer to have a user with staff-level permissions.
 1. Login to docker shell:
 
     ```
-    docker exec -it portal_django /bin/bash
+    docker exec -it core_portal_django /bin/bash
     ```
-    If you are on local, container name is core_portal_django.
 
 2. Enter python shell:
     ```
