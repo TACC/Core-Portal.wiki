@@ -10,18 +10,17 @@ Some tasks require a developer to have a user with staff-level permissions.
 0. (Optional) Completely shut down all of your containers and restart them.
 
 1. Login to docker shell:
-
-    ```
+    ```sh
     docker exec -it core_portal_django /bin/bash
     ```
 
 2. Enter python shell:
-    ```
+    ```sh
     python manage.py shell
     ```
 
 3. Find & Update your user:
-    ```
+    ```sh
     from django.contrib.auth import get_user_model
     my_user = get_user_model().objects.get(username="my_username")
     # Set your local user to be "staff" or "superuser"
@@ -31,7 +30,7 @@ Some tasks require a developer to have a user with staff-level permissions.
     ```
 
 4. (If needed) Inspect `SetupEvent`s to view logs
-    ```
+    ```sh
     from portal.apps.onboarding.models import SetupEvent
     # Get your user model (change "my_username" to your username)
     # Inspect your user setup events, if things go wrong and we need additional debugging data
