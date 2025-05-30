@@ -3,11 +3,8 @@ Some tasks require a developer to have a user with staff-level permissions.
 ### Use Cases
 
 - Test Onboarding as an admin (at URL `/workbench/onboarding/admin`).
-- On portals integrated with CMS (e.g. [DesignSafe](https://github.com/DesignSafe-CI/portal/)), login to CMS via TAS. 
 
 ### Steps
-
-0. (Optional) Completely shut down all of your containers and restart them.
 
 1. Login to docker shell:
     ```sh
@@ -41,4 +38,5 @@ Some tasks require a developer to have a user with staff-level permissions.
 ### Related
 
 - [TACC/Core-CMS: How to Set Your User as Staff or Superuser](https://github.com/TACC/Core-CMS/wiki/How-to-Set-Your-User-as-Staff-or-Superuser)
+- [DesignSafe-CI/portal: How to Set Your User as Staff or Superuser](https://github.com/DesignSafe-CI/portal/wiki/How-to-Set-Your-User-as-Staff-or-Superuser)
 - [Confluence: CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231)
