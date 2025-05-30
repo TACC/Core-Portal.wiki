@@ -3,6 +3,7 @@ Some tasks require a developer to have a user with staff-level permissions.
 ### Use Cases
 
 - Test Onboarding as an admin (at URL `/workbench/onboarding/admin`).
+- On portals integrated with CMS (e.g. [DesignSafe](https://github.com/DesignSafe-CI/portal/)), login to CMS via TAS. 
 
 ### Steps
 
